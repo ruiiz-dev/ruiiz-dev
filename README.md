@@ -1,4 +1,4 @@
-# Hola, soy Esteban 👋
+# Hola, soy Esteban
 
 **Ingeniero de software en Medellín.** Construyo software, robots y videojuegos con IA
 y lo documento en público: demo, código y evidencia.
@@ -7,13 +7,11 @@ y lo documento en público: demo, código y evidencia.
 
 ---
 
-## 🔧 Lo que estoy construyendo ahora
+## Lo que estoy construyendo ahora
 
-- 🤖 **Robot de juguete controlado por IA**: de juguete a robot que obedece a Claude. [Ver el proceso](TODO-enlace)
-- 🎮 **Mi videojuego**: avances del mundo y la jugabilidad. [Ver avances](TODO-enlace)
-- 📓 **Bitácora RUIIZ**: proyectos reales, con demo y código. [estebanjimenezruiz.com](https://estebanjimenezruiz.com)
+- **Bitácora RUIIZ**: proyectos reales, con demo y código. [estebanjimenezruiz.com](https://estebanjimenezruiz.com)
 
-## 📬 Hablemos
+## Hablemos
 
 [Instagram @ruiiz.dev](https://www.instagram.com/ruiiz.dev/) ·
 [X @ruiiz_dev](https://x.com/ruiiz_dev) ·
